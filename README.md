@@ -7,23 +7,28 @@ To determine the acceleration of four bar linkages given, input is crank(ω2) an
 
 
 ## PROCEDURE:
-1. Open the linkage simulation software and select the Grashof Linkage mechanism.
+*PROCEDURE:*
 
-2. Enter the link lengths and arrange the four links (r2, r3, r4 and the fixed link) according to the given dimensions.
+1. Open the Non-Grashof Mechanism simulation software.
+2. Enter the given values: crank length (r) = 40 mm and connecting rod length (l) = 100 mm.
+3. Set the input crank angle (θ) to 40° and angular velocity (ω₂) to 5 rad/s.
+4. Observe the position, velocity and acceleration diagrams displayed in the simulation.
+5. Note down the calculated velocity, angular velocity and acceleration values from the result table.
 
-3. Set the input crank angle to 124° and angular velocity to 2 rad/s.
+<img width="405" height="296" alt="Screenshot 2026-12-02 195322" src="https://github.com/user-attachments/assets/a3f5d456-1ffc-41a2-ae0b-146717a4ae64" />
+<img width="857" height="336" alt="Screenshot 2026-12-02 195202" src="https://github.com/user-attachments/assets/8b1ec28f-0275-4c22-be82-a196315a2428" />
 
-4. Run the simulation to obtain the position, velocity and acceleration diagrams of the links.
-
-5. Observe and record the angular displacement, angular velocity, linear velocity and acceleration values in the given observation table.
-
-<img width="992" height="486" alt="Screenshot 2026-12-02 155418" src="https://github.com/user-attachments/assets/2aa15b1f-24cf-4912-af9b-fc3fb59c63e2" />
 
 
 
 ## Output:
-<img width="906" height="605" alt="Screenshot 2026-12-02 155452" src="https://github.com/user-attachments/assets/626fdc65-11d3-4814-820c-1561ccd09233" />
-<img width="938" height="192" alt="Screenshot 2026-12-02 155505" src="https://github.com/user-attachments/assets/6369c77b-af9f-4e41-bbf4-06313e8080c3" />
+<img width="801" height="525" alt="Screenshot 2026-12-02 195316" src="https://github.com/user-attachments/assets/05f62432-b5a1-47d6-a84b-d613e38bd364" />
+<img width="967" height="526" alt="Screenshot 2026-12-02 195142" src="https://github.com/user-attachments/assets/803a184f-2a92-4237-8b77-0991bf4e8113" />
+<img width="307" height="530" alt="Screenshot 2026-12-02 195153" src="https://github.com/user-attachments/assets/8ee5b07d-fe6d-453e-9fed-4142138b1288" />
+
+
+
+
 
 
 
